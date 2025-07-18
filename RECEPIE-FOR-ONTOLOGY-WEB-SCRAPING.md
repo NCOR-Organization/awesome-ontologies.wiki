@@ -1,18 +1,18 @@
 ## KNOWN SOURCES 
 #### Ontology banks
-"http://www.obofoundry.org/",  
-"https://bioportal.bioontology.org/",   
-"https://lov.linkeddata.es/dataset/lov/",
 
-"https://datahub.io/",
+- [ ] "http://www.obofoundry.org/",  
+- [ ] "https://bioportal.bioontology.org/",   
+- [ ] "https://lov.linkeddata.es/dataset/lov/",
+- [ ] "https://datahub.io/",
+- [ ] "https://www.w3.org/TR/owl-guide/"
+- [ ] "https://www.ebi.ac.uk/ols4/downloads" (@KeilaiA find 6/23/25)
 
-"https://www.w3.org/TR/owl-guide/"
-
-"https://www.ebi.ac.uk/ols4/downloads" (@KeilaiA find 6/23/25)
+ 
 #### Outer reach
-"https://github.com"
 
-the wild wild web
+- [ ] "https://github.com"
+- [ ] the wild wild web
 
 
 ## TOOLS
@@ -23,7 +23,7 @@ LLMs for drafting the script and other suggestions
 
 Use GitHub Releases for uploading >100MB files (Git Large File Storage is not free)
 
-target ontology file extensions: .owl, .ttl, .rfd, .mowl , ...etc
+
 
 
 
@@ -42,3 +42,21 @@ target ontology file extensions: .owl, .ttl, .rfd, .mowl , ...etc
 11. Rinse and repeat for all ontology banks;
 12. Find a strategy for dealing with the ontology files in the outer reach (github, or other www).
 
+
+## *Requirements* for the script:
+- Model our script after the inspected webpage you want to scrape (use HTML tags as hints, declare the file extensions etc);
+- Target ontology file extensions: .owl, .ttl, .rfd, .mowl   (else?)
+- Save the file with its original name, do not modify it.
+- Mind if you can generalize the web scraping method to all webpages of the ontology bank;
+- Avoid downloading duplicates from the same ontology bank, but do not worry about duplicates across different ontology banks.
+- Limit the requests to the ontology bank in order not to overburden the server or being blocked. 
+- Use APIs, if available.
+- Compare within the script the number M of files you are downloading, with the N declared by the ontology bank (ideally N-M=0)
+- If an ontology file is present in the page, but could not be downloaded, bookmark the page for manual investigation (maybe discover what was the problem)
+- If multiple versions of the same ontology are available, download the latest one.
+- Not needed: constant feed of ontology files from the ontology bank when a new version is uploaded. 
+- The outputs of the scraping should be two: a folder of the retrieved ontology files, and a report for each ontology file.
+- The report should make clear the provenance of the file (website, timestamp, additional message if the file was missing).
+
+
+ 
