@@ -13,14 +13,17 @@
 - [ ] https://lod-cloud.net/
 - [ ] http://www.oeg-upm.net/
 - [ ] https://www.freebase.com/  (legacy)
-- [ ] `https://www.researchgate.net/`
-- [ ] `https://www.academia.edu/`
 ...else?
  
 #### Outer reach
 
 - [ ] "https://github.com"
+- [ ] "https://bitbucket.com/"
+- [ ] "https://gitlab.com/"
+- [ ] `https://www.researchgate.net/`
+- [ ] `https://www.academia.edu/`
 - [ ] the wild wild web
+
 
 
 ## TOOLS
