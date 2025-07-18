@@ -2,15 +2,10 @@
 
 "http://www.obofoundry.org/",  
 "https://bioportal.bioontology.org/",   
-
 "https://lov.linkeddata.es/dataset/lov/",
-
 "https://datahub.io/",
-
 "https://www.w3.org/TR/owl-guide/"
-
 "https://www.ebi.ac.uk/ols4/downloads" (@KeilaiA find 6/23/25)
-
 the wild wild web
 
 ## TOOLS
