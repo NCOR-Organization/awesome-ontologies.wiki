@@ -9,10 +9,10 @@
 - [ ] "https://datahub.io/",       
 - [ ] "https://www.w3.org/TR/owl-guide/"       (Sam)
 - [ ] "https://www.ebi.ac.uk/ols4/downloads" (@KeilaiA find 6/23/25)  (Fede)
-- [ ] `https://schema.org/docs/full.html`
-- [ ] https://lod-cloud.net/
-- [ ] http://www.oeg-upm.net/
-- [ ] https://www.freebase.com/  (legacy)
+- [ ] "https://schema.org/docs/full.html"
+- [ ] "https://lod-cloud.net/"
+- [ ] "http://www.oeg-upm.net/"
+- [ ] "https://www.freebase.com/"  (legacy site from Google)
 ...else?
  
 #### Outer reach
@@ -20,8 +20,8 @@
 - [ ] "https://github.com"
 - [ ] "https://bitbucket.com/"
 - [ ] "https://gitlab.com/"
-- [ ] `https://www.researchgate.net/`
-- [ ] `https://www.academia.edu/`
+- [ ] "https://www.researchgate.net/"
+- [ ] "https://www.academia.edu/"
 - [ ] the wild wild web
 
 
@@ -62,9 +62,9 @@ Use GitHub Releases for uploading >100MB files (Git Large File Storage is not fr
 - Avoid downloading duplicates from the same ontology bank, but do not worry about duplicates across different ontology banks.
 - Limit the requests to the ontology bank in order not to overburden the server or being blocked. 
 - Use APIs, if available.
-- Compare within the script the number M of files you are downloading, with the N declared by the ontology bank (ideally N-M=0)
-- If an ontology file is present in the page, but could not be downloaded, bookmark the page for manual investigation (maybe discover what was the problem)
-- If multiple versions of the same ontology are available, download the latest one.
+- Compare within the script the number N of files you are downloading, with the M declared by the ontology bank (ideally M-N=0)
+- If an ontology file is present in the page, but could not be downloaded, bookmark the page for later manual investigation (maybe discover what was the problem)
+- If multiple versions of the same ontology are available in the same ontology bank, download the latest one.
 - Not needed: constant feed of ontology files from the ontology bank when a new version is uploaded. 
 - The outputs of the scraping should be two: a folder of the retrieved ontology files, and a csv report about each ontology file;
 - The report should make clear the provenance of the files with: filename, http provenance, time of download, file extension, missing;
