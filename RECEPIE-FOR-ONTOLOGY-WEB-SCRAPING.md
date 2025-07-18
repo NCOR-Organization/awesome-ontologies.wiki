@@ -1,13 +1,21 @@
+             `disclaimer: help improving this Wiki by modifying this .md file!`
+
 ## KNOWN SOURCES 
 #### Ontology banks
 
-- [ ] "http://www.obofoundry.org/",  
+- [ ] "http://www.obofoundry.org/",   
 - [ ] "https://bioportal.bioontology.org/",   
-- [ ] "https://lov.linkeddata.es/dataset/lov/",
-- [ ] "https://datahub.io/",
-- [ ] "https://www.w3.org/TR/owl-guide/"
-- [ ] "https://www.ebi.ac.uk/ols4/downloads" (@KeilaiA find 6/23/25)
-
+- [ ] "https://lov.linkeddata.es/dataset/lov/",    (Rob)
+- [ ] "https://datahub.io/",       
+- [ ] "https://www.w3.org/TR/owl-guide/"       (Sam)
+- [ ] "https://www.ebi.ac.uk/ols4/downloads" (@KeilaiA find 6/23/25)  (Fede)
+- [ ] `https://schema.org/docs/full.html`
+- [ ] https://lod-cloud.net/
+- [ ] http://www.oeg-upm.net/
+- [ ] https://www.freebase.com/  (legacy)
+- [ ] `https://www.researchgate.net/`
+- [ ] `https://www.academia.edu/`
+...else?
  
 #### Outer reach
 
@@ -17,9 +25,9 @@
 
 ## TOOLS
 
-Python 3 with libraries like: BeautifulSoup, Scrapy, Selenium
+Python 3 with libraries like: BeautifulSoup, Scrapy, Selenium, request , urllib3,  lxml  
 
-LLMs for drafting the script and other suggestions
+LLMs for drafting the script and other suggestions (Claude is very good)
 
 Use GitHub Releases for uploading >100MB files (Git Large File Storage is not free)
 
@@ -30,12 +38,12 @@ Use GitHub Releases for uploading >100MB files (Git Large File Storage is not fr
 ## GENERAL STRATEGY
 
 1. Discover and list all websites in which ontologies files are publicly stored, i.e. ontology banks, besides the generic www. (LLMs can help);
-2. Declare to theteam you are scraping the selected ontology bank(s);
+2. Declare to theteam you are scraping the selected ontology bank(s); 
 3. Pick an ontology bank and check its database metadata: how many ontology files, their types, if logic is required, etc;
 4. *Inspect* in some webpages the ontology bank's HTML+CSS+JavaScript source code to understand where the files are located. (LLMs can help);
 5. Generate a script that collect all ontologies in the selected ontology bank. (LLMs can help);
 6. Test the script to a portion of the ontology bank and see all *requirements* are met;
-7. Run the script with your favorite IDE (using a virtual machine is recommended);
+7. Run the script with your favorite IDE (using a virtual environment is recommended);
 8. Zip the folder of the ontology files;
 9. Upload the two web scraping outputs (folder and report) as a Github release in the NCOR Awesome Ontologies repo, adding the the script you used in the comment, plus other considerations.
 10. Declare to the team you completed the task and be ready for reviews or to redo something;
@@ -44,8 +52,8 @@ Use GitHub Releases for uploading >100MB files (Git Large File Storage is not fr
 
 
 ## *Requirements* for the script:
-- Model our script after the inspected webpage you want to scrape (use HTML tags as hints, declare the file extensions etc);
-- Target ontology file extensions: .owl, .ttl, .rfd, .mowl   (else?)
+- Web crawling phase: model the script after the inspected webpage you want to scrape (use HTML tags as hints, declare the file extensions etc);
+- Data extraction phase: Target the possible ontology file extensions: .owl, .ttl, .rdf, .n3 , .jsonld  ,  .rdf/xml , .obo , .schacl (else?)
 - Save the file with its original name, do not modify it.
 - Mind if you can generalize the web scraping method to all webpages of the ontology bank;
 - Avoid downloading duplicates from the same ontology bank, but do not worry about duplicates across different ontology banks.
@@ -55,8 +63,10 @@ Use GitHub Releases for uploading >100MB files (Git Large File Storage is not fr
 - If an ontology file is present in the page, but could not be downloaded, bookmark the page for manual investigation (maybe discover what was the problem)
 - If multiple versions of the same ontology are available, download the latest one.
 - Not needed: constant feed of ontology files from the ontology bank when a new version is uploaded. 
-- The outputs of the scraping should be two: a folder of the retrieved ontology files, and a report for each ontology file.
-- The report should make clear the provenance of the file (website, timestamp, additional message if the file was missing).
+- The outputs of the scraping should be two: a folder of the retrieved ontology files, and a csv report about each ontology file;
+- The report should make clear the provenance of the files with: filename, http provenance, time of download, file extension, missing;
+- Not needed: processing the scraped files or creating a database with them.
+
 
 
  
