@@ -3,18 +3,29 @@
 ## KNOWN SOURCES 
 #### Ontology banks
 
-- [Y] "http://www.obofoundry.org/"   (Greg)   
+| Website                              | Status           | Declared ont. files | Login for download | API | robots.txt | Note | Assignee |
+| ------------------------------------ | ---------------- | ------------------- | ------------------ | --- | ---------- | ---- | -------- |
+| http://www.obofoundry.org/           | reviewing (Fede) |                     |    no              |     |            |      | Greg     |
+| https://bioportal.bioontology.org/   |                  |                     |                    |     |            |      |          |
+| https://www.ebi.ac.uk/ols4/downloads |                  |                     |                    |     |            |      | Fede     |
+|                                      |                  |                     |                    |     |            |      |          |
+|                                      |                  |                     |                    |     |            |      |          |
+|                                      |                  |                     |                    |     |            |      |          |
+|                                      |                  |                     |                    |     |            |      |          |
+
+
+- [Rev] "http://www.obofoundry.org/"   (Greg)    
 - [ ] "https://bioportal.bioontology.org/"
 - [ ] "https://www.ebi.ac.uk/ols4/downloads" (@KeilaiA find 6/23/25) (API confirmed) (Fede)
 - [ ] "https://lov.linkeddata.es/dataset/lov/" (API confirmed)    (Rob)
-- [x] "https://www.w3.org/"  (check TR (Technical Reports) and ns (namespace) directories)    (Sam)
+- [Rev] "https://www.w3.org/"  (check TR (Technical Reports) and ns (namespace) directories)    (Sam)
 - [ ] "https://schema.org/docs/full.html"
 - [ ] "https://datahub.io/",       
 - [ ] "https://lod-cloud.net/"
 - [ ] "http://www.oeg-upm.net/"
 - [ ] "https://www.freebase.com/"  (legacy site from Google)
 - [ ] https://agroportal.lirmm.fr/
-- [ ] http://www.ecitations.net/
+- [ ] http://www.ecitations.net/    
 ...else?
  
 #### Outer reach
