@@ -3,11 +3,11 @@
 ## KNOWN SOURCES 
 #### Ontology banks
 
-- [ ] "http://www.obofoundry.org/",   
+- [Y] "http://www.obofoundry.org/"   (Greg)   
 - [ ] "https://bioportal.bioontology.org/"
 - [ ] "https://www.ebi.ac.uk/ols4/downloads" (@KeilaiA find 6/23/25) (API confirmed) (Fede)
 - [ ] "https://lov.linkeddata.es/dataset/lov/" (API confirmed)    (Rob)
-- [ ] "https://www.w3.org/"  (check TR (Technical Reports) and ns (namespace) directories)    (Sam)
+- [x] "https://www.w3.org/"  (check TR (Technical Reports) and ns (namespace) directories)    (Sam)
 - [ ] "https://schema.org/docs/full.html"
 - [ ] "https://datahub.io/",       
 - [ ] "https://lod-cloud.net/"
@@ -48,7 +48,7 @@ Use GitHub Releases for uploading >100MB files (Git Large File Storage is not fr
 6. Test the script to a portion of the ontology bank and see all *requirements* are met;
 7. Run the script with your favorite IDE (using a virtual environment is recommended);
 8. Zip the folder of the ontology files;
-9. Upload the two web scraping outputs (folder and report) as a Github release in the NCOR Awesome Ontologies repo, adding the the script you used in the comment, plus other considerations.
+9. Upload the two web scraping outputs (folder and report) as a Github release in the NCOR Awesome Ontologies repo, with the Source you harvested as title, and adding the the script you used in the comment, plus other considerations.
 10. Declare to the team you completed the task and be ready for reviews or to redo something;
 11. Rinse and repeat for all ontology banks;
 12. Find a strategy for dealing with the ontology files in the outer reach (github, or other www).
