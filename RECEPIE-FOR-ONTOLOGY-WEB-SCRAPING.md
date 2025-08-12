@@ -7,7 +7,7 @@
 | ------------------------------------ | ---------------- | ------------------- | ------------------ | --- | ---------- | ---- | -------- |
 | http://www.obofoundry.org/           | reviewing (Fede) |                     |    no              |     |            |      | Greg     |
 | https://bioportal.bioontology.org/   |                  |                     |                    |     |            |      |          |
-| https://www.ebi.ac.uk/ols4/downloads |                  |                     |                    |     |            |      | Fede     |
+| https://www.ebi.ac.uk/ols4/downloads |                  |                     |    no                |https://www.ebi.ac.uk/ols4/api/ontologies/{ontology_id}/downloads     |            |      | Fede     |
 |                                      |                  |                     |                    |     |            |      |          |
 |                                      |                  |                     |                    |     |            |      |          |
 |                                      |                  |                     |                    |     |            |      |          |
